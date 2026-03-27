@@ -1,8 +1,8 @@
-# Sourceシステム
+# ソースシステム
 
-Source（ソース）はArsPaperの魔力エネルギーです。儀式やSourcelinkの燃料として使用されます。
+ソースはArsPaperの魔力エネルギーです。儀式やソースリンクの燃料として使用されます。
 
-## Source Jar（ソースジャー）
+## ソースジャー
 
 魔力を貯蔵するブロックです。
 
@@ -10,16 +10,16 @@ Source（ソース）はArsPaperの魔力エネルギーです。儀式やSource
 |------|-----|
 | アイテムID | `source_jar` |
 | ベースブロック | DECORATED_POT（壺） |
-| 最大容量 | 10,000 Source |
+| 最大容量 | 10,000 ソース |
 | 設置 | 右クリックで設置、スニークで回収 |
 
-### Creative Source Jar
+### クリエイティブソースジャー
 - アイテムID: `creative_source_jar`
-- 無限にSourceを供給するクリエイティブ専用ジャー
+- 無限にソースを供給するクリエイティブ専用ジャー
 
-## Sourcelink（ソースリンク）
+## ソースリンク
 
-自動的にSourceを生成し、近接するSource Jarに供給する装置です。
+自動的にソースを生成し、近接するソースジャーに供給する装置です。
 
 ### ヴォルカニック（Volcanic）
 | 項目 | 値 |
@@ -30,7 +30,7 @@ Source（ソース）はArsPaperの魔力エネルギーです。儀式やSource
 
 #### 燃料価値テーブル
 
-| カテゴリ | アイテム | Source/個 |
+| カテゴリ | アイテム | ソース/個 |
 |---------|---------|----------|
 | 低価値 | STICK, BAMBOO, WHITE_CARPET | 10 |
 | やや低 | 木材ハーフブロック各種（OAK_SLAB等） | 15 |
@@ -49,7 +49,7 @@ Source（ソース）はArsPaperの魔力エネルギーです。儀式やSource
 
 #### 食料価値テーブル
 
-| カテゴリ | アイテム | Source/個 |
+| カテゴリ | アイテム | ソース/個 |
 |---------|---------|----------|
 | 低価値 | COOKIE, DRIED_KELP, MELON_SLICE, SWEET_BERRIES, GLOW_BERRIES, POISONOUS_POTATO, TROPICAL_FISH | 10 |
 | やや低 | APPLE, BEETROOT, CARROT, POTATO, BAKED_POTATO, SPIDER_EYE, COD, SALMON, CHICKEN, MUTTON, RABBIT | 15 |
@@ -69,7 +69,7 @@ Source（ソース）はArsPaperの魔力エネルギーです。儀式やSource
 
 #### 錬金素材価値テーブル
 
-| カテゴリ | アイテム | Source/個 |
+| カテゴリ | アイテム | ソース/個 |
 |---------|---------|----------|
 | 低価値 | GLASS_BOTTLE, SUGAR, GUNPOWDER, REDSTONE, GLOWSTONE_DUST, SPIDER_EYE | 10 |
 | 中価値 | NETHER_WART, FERMENTED_SPIDER_EYE, GLISTERING_MELON_SLICE, GOLDEN_CARROT, PUFFERFISH, MAGMA_CREAM | 20 |
@@ -85,21 +85,21 @@ Source（ソース）はArsPaperの魔力エネルギーです。儀式やSource
 | アイテムID | `vitalic_sourcelink` |
 | ベースブロック | BARREL |
 | 生成方式 | 定期生成 + 近くでMobが倒されるとボーナス |
-| 生成量 | 20 Source/ティック + 50 Source/キル（半径10ブロック） |
+| 生成量 | 20 ソース/ティック + 50 ソース/キル（半径10ブロック） |
 
 ## ホッパー連携
 
-燃料ベースのSourcelink（Volcanic, Mycelial, Alchemical）はホッパーからのアイテム自動投入に対応しています。
+燃料ベースのソースリンク（Volcanic, Mycelial, Alchemical）はホッパーからのアイテム自動投入に対応しています。
 
-- Sourcelinkの上にホッパーを設置すると、アイテムが自動的にSourceに変換されます
+- ソースリンクの上にホッパーを設置すると、アイテムが自動的にソースに変換されます
 - 変換レートは右クリック投入と同一です
 - 対応していないアイテムはホッパーからの搬入がブロックされます（ホッパー内に残ります）
 - 大量の燃料を自動供給する仕組みとして活用できます
 
-## Sourceネットワーク
+## ソースネットワーク
 
 ### ドミニオンワンド
-Source Jar同士、またはSourcelinkとSource Jarを接続するツールです。
+ソースジャー同士、またはソースリンクとソースジャーを接続するツールです。
 
 | 項目 | 値 |
 |------|-----|
@@ -108,6 +108,6 @@ Source Jar同士、またはSourcelinkとSource Jarを接続するツールで�
 | 使い方 | 接続元→接続先の順に右クリック |
 
 ### 転送
-- Sourcelinkは近接するSource Jarに自動でSourceを供給
-- Source Jar間はドミニオンワンドで接続することで転送可能
+- ソースリンクは近接するソースジャーに自動でソースを供給
+- ソースジャー間はドミニオンワンドで接続することで転送可能
 - 転送はスケジューラーにより定期的に実行

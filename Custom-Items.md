@@ -12,26 +12,26 @@
 | `wand_novice` | BLAZE_ROD | 見習いのワンド（1スロット、ティア1） |
 | `wand_apprentice` | BLAZE_ROD | 魔術師のワンド（1スロット、ティア2） |
 | `wand_archmage` | BLAZE_ROD | 大魔導士のワンド（1スロット、ティア3） |
-| `dominion_wand` | STICK | ドミニオンワンド（Source接続ツール） |
+| `dominion_wand` | STICK | ドミニオンワンド（ソース接続ツール） |
 
 ## ブロック
 
 | アイテムID | ベース | 説明 |
 |----------|-------|------|
 | `scribing_table` | LECTERN | スクライビングテーブル（グリフアンロック台） |
-| `source_jar` | DECORATED_POT | ソースジャー（Source貯蔵、最大10,000） |
-| `creative_source_jar` | DECORATED_POT | 無限ソースジャー（クリエイティブ用） |
-| `ritual_core` | ENCHANTING_TABLE | リチュアルコア（儀式の中心ブロック） |
-| `pedestal` | BREWING_STAND | ペデスタル（儀式の素材台座） |
+| `source_jar` | DECORATED_POT | ソースジャー（ソース貯蔵、最大10,000） |
+| `creative_source_jar` | DECORATED_POT | クリエイティブソースジャー（クリエイティブ用） |
+| `ritual_core` | ENCHANTING_TABLE | 儀式の核（儀式の中心ブロック） |
+| `pedestal` | BREWING_STAND | 台座（儀式の素材台座） |
 
-## Sourcelink
+## ソースリンク
 
 | アイテムID | ベース | 説明 |
 |----------|-------|------|
-| `volcanic_sourcelink` | FURNACE | ヴォルカニック（燃料消費でSource生成） |
-| `mycelial_sourcelink` | SMOKER | マイセリアル（食料消費でSource生成） |
-| `alchemical_sourcelink` | BREWING_STAND | アルケミカル（醸造でSource生成） |
-| `vitalic_sourcelink` | BARREL | バイタリック（生命力でSource生成） |
+| `volcanic_sourcelink` | FURNACE | ヴォルカニック（燃料消費でソース生成） |
+| `mycelial_sourcelink` | SMOKER | マイセリアル（食料消費でソース生成） |
+| `alchemical_sourcelink` | BREWING_STAND | アルケミカル（醸造でソース生成） |
+| `vitalic_sourcelink` | BARREL | バイタリック（生命力でソース生成） |
 
 ## 消費アイテム
 
@@ -60,5 +60,5 @@
 
 - **管理コマンド**: `/ars give <itemId>` で直接入手
 - **クラフトレシピ**: レシピブラウザ (`/ars recipes`) で確認
-- **儀式**: リチュアルコアを使用した儀式クラフト
+- **儀式**: 儀式の核を使用した儀式クラフト
 - **ルートテーブル**: 一部アイテムはモンスタードロップに追加

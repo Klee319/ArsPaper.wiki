@@ -38,7 +38,7 @@ P B A
 
 **儀式レシピ** (見習いの魔法書からアップグレード):
 - **コアアイテム**: 見習いの魔法書 (custom:spell_book_novice) x1
-- **ペデスタル**:
+- **台座**:
   - ダイヤモンドブロック (DIAMOND_BLOCK) x1
   - エメラルドブロック (EMERALD_BLOCK) x1
   - ラピスブロック (LAPIS_BLOCK) x1
@@ -47,13 +47,13 @@ P B A
   - クォーツブロック (QUARTZ_BLOCK) x1
   - ブレイズロッド (BLAZE_ROD) x1
   - ソースジェムブロック (custom:source_gem_block) x1
-- **Source消費**: 1,000
+- **ソース消費**: 1,000
 
 #### 大魔導士の魔導書 (spell_book_archmage)
 
 **儀式レシピ** (魔術師の魔術書からアップグレード):
 - **コアアイテム**: 魔術師の魔術書 (custom:spell_book_apprentice) x1
-- **ペデスタル**:
+- **台座**:
   - ネザースター (NETHER_STAR) x1
   - ネザライトブロック (NETHERITE_BLOCK) x1
   - 泣く黒曜石 (CRYING_OBSIDIAN) x1
@@ -62,7 +62,7 @@ P B A
   - エンダーアイ (ENDER_EYE) x1
   - 不死のトーテム (TOTEM_OF_UNDYING) x1
   - ソースジェムブロック (custom:source_gem_block) x1
-- **Source消費**: 5,000
+- **ソース消費**: 5,000
 
 ---
 
@@ -103,7 +103,7 @@ L G L
 
 ### ドミニオンワンド (dominion_wand)
 
-Sourceネットワークの接続に使用するツールです。
+ソースネットワークの接続に使用するツールです。
 
 **作業台レシピ** (定形):
 ```

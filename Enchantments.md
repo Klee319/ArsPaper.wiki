@@ -1,6 +1,6 @@
 # カスタムエンチャント
 
-ArsPaperのエンチャントはPaper Registry APIベースで実装されており、バニラのエンチャントシステムと統合されています。
+ArsPaperのエンチャントはPaper レジストリAPIベースで実装されており、バニラのエンチャントシステムと統合されています。
 
 ## エンチャント一覧
 
@@ -33,11 +33,11 @@ ArsPaperのエンチャントはPaper Registry APIベースで実装されてお
 
 ## エンチャント本クラフト儀式
 
-リチュアルコアで以下のレシピでエンチャント本を作成します。儀式の実行時にコアアイテム（本）は消費されます。
+儀式の核で以下のレシピでエンチャント本を作成します。儀式の実行時にコアアイテム（本）は消費されます。
 
 ### マナ再生
 
-| レベル | コアアイテム | ペデスタル素材 | Source消費 |
+| レベル | コアアイテム | 台座素材 | ソース消費 |
 |--------|-------------|---------------|-----------|
 | I | BOOK | source_gem x2, GHAST_TEAR x1, LAPIS_LAZULI x2 | 500 |
 | II | BOOK | source_gem x3, GHAST_TEAR x2, LAPIS_LAZULI x4 | 1,000 |
@@ -45,7 +45,7 @@ ArsPaperのエンチャントはPaper Registry APIベースで実装されてお
 
 ### マナ上昇
 
-| レベル | コアアイテム | ペデスタル素材 | Source消費 |
+| レベル | コアアイテム | 台座素材 | ソース消費 |
 |--------|-------------|---------------|-----------|
 | I | BOOK | source_gem x2, DIAMOND x2, LAPIS_LAZULI x2 | 500 |
 | II | BOOK | source_gem x3, DIAMOND x4, LAPIS_LAZULI x4 | 1,000 |
@@ -53,7 +53,7 @@ ArsPaperのエンチャントはPaper Registry APIベースで実装されてお
 
 ### 共有
 
-| レベル | コアアイテム | ペデスタル素材 | Source消費 |
+| レベル | コアアイテム | 台座素材 | ソース消費 |
 |--------|-------------|---------------|-----------|
 | I | BOOK | source_gem x2, ENDER_PEARL x2, PHANTOM_MEMBRANE x2, source_gem x3 | 1,200 |
 

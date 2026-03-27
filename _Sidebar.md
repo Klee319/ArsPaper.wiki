@@ -22,7 +22,7 @@
 - [[素材アイテム|Materials]]
 
 **ブロック・設備**
-- [[Sourceシステム|Source-System]]
+- [[ソースシステム|Source-System]]
 - [[儀式システム|Ritual-System]]
 
 **設定**

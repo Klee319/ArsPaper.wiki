@@ -8,7 +8,7 @@ ArsPaperの動作はすべて設定ファイルで制御されます。サーバ
 
 | ファイル | 説明 |
 |---------|------|
-| `config.yml` | プラグインの基本設定（マナ、Geyser互換、ルートテーブル） |
+| `config.yml` | プラグインの基本設定（マナ、統合版互換、ルートテーブル） |
 | `glyphs.yml` | グリフ（スペルコンポーネント）の定義 - ティア、マナコスト、増強上限、パラメータ、解放コスト |
 | `items.yml` | アイテムレシピ（作業台・儀式）と儀式エフェクトの定義 |
 | `materials.yml` | 中間素材アイテム（ソースジェム、マジックファイバー等）の定義 |
@@ -46,7 +46,7 @@ mana:
 geyser:
   # trueにするとCustomModelDataを設定しない
   # 統合版でアイテムが透明になる問題を回避
-  # リソースパック未使用のGeyserサーバーではtrueにすること
+  # リソースパック未使用の統合版ブリッジ（Geyser等）サーバーではtrueにすること
   disable-custom-model-data: true
 
 loot:
@@ -68,7 +68,7 @@ loot:
 | `mana.default-regen-rate` | int | `5` | 1回のリジェンティックで回復するマナ量 |
 | `mana.regen-interval-ticks` | int | `20` | マナ回復の間隔（tick）。20 = 1秒ごとに回復 |
 | `mana.per-glyph-unlock-bonus` | int | `5` | グリフを1つ解放するごとに最大マナが増加する量。50グリフ解放で+250 |
-| `geyser.disable-custom-model-data` | bool | `true` | Geyser（統合版）サーバーでは `true` 推奨。リソースパック使用時は `false` に |
+| `geyser.disable-custom-model-data` | bool | `true` | 統合版ブリッジ（Geyser等）サーバーでは `true` 推奨。リソースパック使用時は `false` に |
 | `loot.enabled` | bool | `true` | `false` でルートチェストへのカスタムアイテム追加を完全無効化 |
 | `loot.enchant-book-chance` | double | `0.05` | マナ再生/マナ上昇エンチャント本の出現率（5%） |
 | `loot.enchanted-golden-apple-chance` | double | `0.01` | エンチャント金リンゴの出現率（1%） |
@@ -83,7 +83,7 @@ mana:
   per-glyph-unlock-bonus: 10  # グリフ解放ボーナス2倍
 ```
 
-### 設定例：Geyserサーバー
+### 設定例：統合版対応サーバー
 
 ```yaml
 geyser:
@@ -156,7 +156,7 @@ glyphs:
 
 ### グリフエントリの例
 
-#### 形態（Form）の例 - 投擲
+#### 形態（フォーム）の例 - 投擲
 
 ```yaml
 glyphs:
@@ -172,7 +172,7 @@ glyphs:
         LAPIS_BLOCK: 1
 ```
 
-#### 効果（Effect）の例 - ダメージ
+#### 効果（エフェクト）の例 - ダメージ
 
 ```yaml
   harm:
@@ -197,7 +197,7 @@ glyphs:
         GOLDEN_SWORD: 1
 ```
 
-#### 効果（Effect）の例 - ブロック破壊
+#### 効果（エフェクト）の例 - ブロック破壊
 
 ```yaml
   break:
@@ -382,7 +382,7 @@ items:
 
 ### 儀式レシピ (ritual)
 
-儀式コア + 台座にアイテムを配置し、Sourceを消費してクラフトします。
+儀式の核 + 台座にアイテムを配置し、ソースを消費してクラフトします。
 
 ```yaml
   upgrade_spell_book_apprentice:
@@ -398,16 +398,16 @@ items:
         - "QUARTZ_BLOCK x1"
         - "BLAZE_ROD x1"
         - "custom:source_gem_block"
-      source: 1000                              # 必要Source量
+      source: 1000                              # 必要ソース量
       result: "custom:spell_book_apprentice"    # 結果アイテム
 ```
 
 | フィールド | 説明 |
 |-----------|------|
 | `method` | `ritual` を指定 |
-| `core-item` | 儀式コアの上に置くアイテム。`custom:` プレフィックス対応 |
+| `core-item` | 儀式の核の上に置くアイテム。`custom:` プレフィックス対応 |
 | `pedestal-items` | 台座に置く素材リスト（順不同）。`"素材名 x数量"` 記法対応 |
-| `source` | 消費するSource量。近隣のSource Jarから供給 |
+| `source` | 消費するソース量。近隣のソースジャーから供給 |
 | `result` | 結果アイテム。省略時=`items:`セクションのキー名がカスタムアイテムIDになる |
 | `result-amount` | 結果の個数（省略時=1） |
 
@@ -486,7 +486,7 @@ ritual_effects:
     core-item: <コアアイテム>   # 省略可（省略時=任意のアイテム）
     pedestal-items:
       - <素材リスト>
-    source: <必要Source量>
+    source: <必要ソース量>
 ```
 
 #### エフェクトタイプ一覧
@@ -603,7 +603,7 @@ materials:
       core-item: <コアアイテム>
       pedestal-items:
         - "<素材 x数量>"
-      source: <必要Source量>
+      source: <必要ソース量>
 ```
 
 ### 各フィールドの説明
@@ -611,7 +611,7 @@ materials:
 | フィールド | 型 | 必須 | 説明 |
 |-----------|-----|------|------|
 | `base_material` | Material | はい | バニラアイテムの種類（`PRISMARINE_SHARD`, `STRING` 等） |
-| `custom_model_data` | int | はい | リソースパック用のCustomModelData値 |
+| `custom_model_data` | int | はい | リソースパック用のカスタムモデルデータ値 |
 | `display_name` | string | はい | ゲーム内表示名 |
 | `name_color` | string | はい | 名前の色。`&0`-`&f` のMinecraft色コード |
 | `lore` | list | いいえ | アイテム説明文のリスト。`&` 色コード対応 |
@@ -712,7 +712,7 @@ threads:
       core-item: <コアアイテム>
       pedestal-items:
         - "<素材 x数量>"
-      source: <必要Source量>
+      source: <必要ソース量>
 ```
 
 ### 各フィールドの説明
@@ -967,7 +967,7 @@ armor_sets:
 | `name_color` | string | はい | アイテム名の色。`&0`-`&f` または Hex `#RRGGBB` |
 | `color` | string | いいえ | 革防具の染色色（Hex `#RRGGBB`）。`material: LEATHER` 時のみ有効 |
 | `material` | Material | はい | 防具の見た目素材。`LEATHER`, `IRON`, `DIAMOND`, `NETHERITE`, `CHAINMAIL`, `GOLD` |
-| `custom_model_data_base` | int | はい | CustomModelData基準値。+0=helmet, +1=chestplate, +2=leggings, +3=boots |
+| `custom_model_data_base` | int | はい | カスタムモデルデータ基準値。+0=helmet, +1=chestplate, +2=leggings, +3=boots |
 | `enchant_glow` | bool | はい | `true` でエンチャントオーラを表示 |
 | `stats.mana_bonus` | int | はい | 各部位装備時の最大マナ増加量 |
 | `stats.mana_regen` | int | はい | 各部位装備時のマナリジェン増加量 |

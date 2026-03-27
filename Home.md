@@ -1,6 +1,6 @@
 # ArsPaper Wiki
 
-**Ars Nouveau MODの機能をバニラ+Geyser互換で再現するPaperプラグイン**
+**Ars Nouveau MODの機能をバニラ+統合版互換で再現するPaperプラグイン**
 
 [![Paper](https://img.shields.io/badge/Paper-1.21.1+-blue)](https://papermc.io/)
 [![Java](https://img.shields.io/badge/Java-21+-orange)](https://www.oracle.com/java/)
@@ -15,7 +15,7 @@
 - [[GUI一覧|GUI-Reference]] - インベントリGUIの操作方法
 
 ### スペルシステム
-- [[スペルシステム概要|Spell-System]] - Form / Effect / Augment の仕組み
+- [[スペルシステム概要|Spell-System]] - フォーム・エフェクト・オーグメントの仕組み
 - [[マナシステム|Mana-System]] - マナの仕組みと計算
 - [[フォーム一覧|Spell-Forms]] - スペル発動方法（8種）
 - [[エフェクト一覧|Spell-Effects]] - スペル効果（69種）
@@ -30,11 +30,11 @@
 - [[素材アイテム|Materials]] - 中間素材とレシピ
 
 ### ブロック・設備
-- [[Sourceシステム|Source-System]] - Source Jar / Sourcelink / ネットワーク
-- [[儀式システム|Ritual-System]] - Ritual Core / Pedestal / 儀式エフェクト
+- [[ソースシステム|Source-System]] - ソースジャー・ソースリンク・ネットワーク
+- [[儀式システム|Ritual-System]] - 儀式の核・台座・儀式エフェクト
 
 ### 設定
-- [[設定ファイル|Configuration]] - config.yml リファレンス
+- [[設定ファイル|Configuration]] - 全設定ファイルリファレンス
 
 ---
 
@@ -43,17 +43,17 @@
 ArsPaper は [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) MODの主要機能をPaper Pluginとして再実装したプロジェクトです。
 
 ### 特徴
-- **バニラ互換**: 新規アイテムIDを追加せず、PDC + CustomModelData で実現
-- **Geyser対応**: Bedrock Edition プレイヤーも利用可能
+- **バニラ互換**: 新規アイテムIDを追加せず、PDC + カスタムモデルデータ で実現
+- **統合版対応**: 統合版 プレイヤーも利用可能
 - **豊富なスペル**: 8種のフォーム × 69種のエフェクト × 22種のオーグメント
 - **カスタム装備**: 3系統×3ティアの防具 + 16種のスレッド強化
 - **儀式システム**: 11種の儀式エフェクト
-- **Sourceネットワーク**: 4種のSourcelinkによる魔力生成・貯蔵・転送
+- **ソースネットワーク**: 4種のソースリンクによる魔力生成・貯蔵・転送
 
 ### 技術制約
 | 制約 | 対応方法 |
 |------|----------|
-| 新規アイテムID不可 | PDC + CustomModelData |
-| Geyser互換 | ArmorStand (Marker:1) ベースのブロック表示 |
+| 新規アイテムID不可 | PDC + カスタムモデルデータ |
+| 統合版互換 | アーマースタンド（マーカー） ベースのブロック表示 |
 | GUI | ボタン式Inventory GUI（クリックイベント） |
-| カスタムエンチャント | Paper Registry APIベース |
+| カスタムエンチャント | Paper レジストリAPIベース |

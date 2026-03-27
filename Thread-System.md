@@ -26,18 +26,18 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 白色の羊毛 (WHITE_WOOL) x1
-- **ペデスタル**:
+- **台座**:
   - マジックファイバー (custom:magebloom_fiber) x1
   - ソースジェム (custom:source_gem) x1
-- **Source消費**: 200
+- **ソース消費**: 200
 
 **一括儀式レシピ** (x3):
 - **コアアイテム**: 白色の羊毛 (WHITE_WOOL) x1
-- **ペデスタル**:
+- **台座**:
   - 白色の羊毛 (WHITE_WOOL) x2
   - マジックファイバー (custom:magebloom_fiber) x3
   - ソースジェム (custom:source_gem) x3
-- **Source消費**: 600
+- **ソース消費**: 600
 - **結果**: 空のスレッド x3
 
 ---
@@ -53,11 +53,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - ガストの涙 (GHAST_TEAR) x2
   - ソースジェム (custom:source_gem) x2
   - マジックファイバー (custom:magebloom_fiber) x2
-- **Source消費**: 1,000
+- **ソース消費**: 1,000
 
 ---
 
@@ -68,11 +68,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - ダイヤモンドブロック (DIAMOND_BLOCK) x2
   - ソースジェム (custom:source_gem) x2
   - マジックファイバー (custom:magebloom_fiber) x2
-- **Source消費**: 1,600
+- **ソース消費**: 1,600
 
 ---
 
@@ -83,11 +83,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - 金のリンゴ (GOLDEN_APPLE) x2
   - ネザライトインゴット (NETHERITE_INGOT) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,600
+- **ソース消費**: 1,600
 
 ---
 
@@ -98,11 +98,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - 盾 (SHIELD) x1
   - ソースジェム (custom:source_gem) x2
   - マジックファイバー (custom:magebloom_fiber) x1
-- **Source消費**: 1,200
+- **ソース消費**: 1,200
 
 ---
 
@@ -113,10 +113,10 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - ブレイズロッド (BLAZE_ROD) x2
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,200
+- **ソース消費**: 1,200
 
 ---
 
@@ -128,12 +128,12 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - ネザライトブロック (NETHERITE_BLOCK) x1
   - 金ブロック (GOLD_BLOCK) x1
   - エメラルドブロック (EMERALD_BLOCK) x1
   - ソースジェム (custom:source_gem) x3
-- **Source消費**: 3,000
+- **ソース消費**: 3,000
 
 ---
 
@@ -144,12 +144,12 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - チェスト (CHEST) x1
   - エンダーチェスト (ENDER_CHEST) x1
   - ダイヤモンド (DIAMOND) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,000
+- **ソース消費**: 1,000
 
 ---
 
@@ -163,11 +163,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - 砂糖 (SUGAR) x2
   - ウサギの足 (RABBIT_FOOT) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,200
+- **ソース消費**: 1,200
 
 ---
 
@@ -177,11 +177,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - ウサギの足 (RABBIT_FOOT) x2
   - スライムボール (SLIME_BALL) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,200
+- **ソース消費**: 1,200
 
 ---
 
@@ -191,11 +191,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - 金のニンジン (GOLDEN_CARROT) x2
   - グロウストーンダスト (GLOWSTONE_DUST) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,200
+- **ソース消費**: 1,200
 
 ---
 
@@ -205,11 +205,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - マグマクリーム (MAGMA_CREAM) x2
   - ブレイズパウダー (BLAZE_POWDER) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,600
+- **ソース消費**: 1,600
 
 ---
 
@@ -219,11 +219,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - フグ (PUFFERFISH) x2
   - シーランタン (SEA_LANTERN) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,200
+- **ソース消費**: 1,200
 
 ---
 
@@ -233,11 +233,11 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - オウムガイの殻 (NAUTILUS_SHELL) x2
   - 海の中心 (HEART_OF_THE_SEA) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 2,000
+- **ソース消費**: 2,000
 
 ---
 
@@ -247,10 +247,10 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - エメラルドブロック (EMERALD_BLOCK) x3
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 1,600
+- **ソース消費**: 1,600
 
 ---
 
@@ -260,13 +260,13 @@
 
 **儀式レシピ**:
 - **コアアイテム**: 空のスレッド (custom:thread_empty) x1
-- **ペデスタル**:
+- **台座**:
   - 羽根 (FEATHER) x2
   - ファントムの皮膜 (PHANTOM_MEMBRANE) x2
   - エリトラ (ELYTRA) x1
   - ネザースター (NETHER_STAR) x1
   - ソースジェム (custom:source_gem) x2
-- **Source消費**: 6,000
+- **ソース消費**: 6,000
 
 ---
 
@@ -274,8 +274,8 @@
 
 スレッドは **儀式** で作成します：
 
-1. リチュアルコアにコアアイテムを配置
-2. ペデスタルに対応する素材を配置
+1. 儀式の核にコアアイテムを配置
+2. 台座に対応する素材を配置
 3. 儀式を発動
 
 → 儀式の詳細: [[儀式システム|Ritual-System]]

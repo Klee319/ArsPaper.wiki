@@ -1,6 +1,6 @@
 # GUI一覧
 
-ArsPaperのGUIはすべてInventory GUIベースで、Geyser（Bedrock Edition）でも使用可能です。
+ArsPaperのGUIはすべてInventory GUIベースで、統合版でも使用可能です。
 
 ## スペルクラフトGUI
 
