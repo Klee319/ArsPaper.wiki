@@ -23,6 +23,7 @@
 | `creative_source_jar` | DECORATED_POT | クリエイティブソースジャー（クリエイティブ用） |
 | `ritual_core` | ENCHANTING_TABLE | 儀式の核（儀式の中心ブロック） |
 | `pedestal` | BREWING_STAND | 台座（儀式の素材台座） |
+| `waystone` | BEACON | ウェイストーン（テレポート先マーカー、ダイヤブロック上に設置） |
 
 ## ソースリンク
 
@@ -38,6 +39,7 @@
 | アイテムID | ベース | 説明 |
 |----------|-------|------|
 | `source_berry` | GLOW_BERRIES | ソースベリー（マナ25即時回復） |
+| `teleport_compass` | COMPASS | テレポートコンパス（ウェイストーンへテレポート） |
 
 ## 中間素材
 
