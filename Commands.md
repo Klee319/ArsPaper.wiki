@@ -22,7 +22,7 @@
 | `/ars give <itemId>` | カスタムアイテムを付与（タブ補完対応） |
 | `/ars reload [reset]` | 設定ファイルを再読込（`reset`で初期化） |
 | `/ars cleanup` | 残留ArmorStandを除去 |
-| `/ars debug mana` | マナ無限モードのトグル |
+| `/ars debug` | デバッグモード（マナ無限）のトグル。サーバー再起動後も維持される |
 | `/ars fixmana [player]` | プレイヤーのマナ値を再計算・修正 |
 | `/ars pvp <on\|off>` | PVPモードの切替 |
 | `/ars glyph unlockall` | 全グリフをアンロック |

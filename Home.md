@@ -12,9 +12,11 @@
 ### 基本ガイド
 - [[はじめに|Getting-Started]] - インストールと初期設定
 - [[コマンド一覧|Commands]] - 全コマンドリファレンス
+- [[GUI一覧|GUI-Reference]] - インベントリGUIの操作方法
 
 ### スペルシステム
 - [[スペルシステム概要|Spell-System]] - Form / Effect / Augment の仕組み
+- [[マナシステム|Mana-System]] - マナの仕組みと計算
 - [[フォーム一覧|Spell-Forms]] - スペル発動方法（8種）
 - [[エフェクト一覧|Spell-Effects]] - スペル効果（69種）
 - [[オーグメント一覧|Spell-Augments]] - スペル増強（22種）
@@ -24,16 +26,14 @@
 - [[カスタムアイテム一覧|Custom-Items]] - 全アイテムリスト
 - [[防具システム|Armor-System]] - 3系統×3ティアの防具
 - [[スレッドシステム|Thread-System]] - 防具用スレッド（16種）
+- [[エンチャント|Enchantments]] - カスタムエンチャント
 - [[素材アイテム|Materials]] - 中間素材とレシピ
 
 ### ブロック・設備
 - [[Sourceシステム|Source-System]] - Source Jar / Sourcelink / ネットワーク
 - [[儀式システム|Ritual-System]] - Ritual Core / Pedestal / 儀式エフェクト
 
-### その他
-- [[エンチャント|Enchantments]] - カスタムエンチャント（PDCベース）
-- [[マナシステム|Mana-System]] - マナの仕組みと計算
-- [[GUI一覧|GUI-Reference]] - インベントリGUIの操作方法
+### 設定
 - [[設定ファイル|Configuration]] - config.yml リファレンス
 
 ---
@@ -56,4 +56,4 @@ ArsPaper は [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouv
 | 新規アイテムID不可 | PDC + CustomModelData |
 | Geyser互換 | ArmorStand (Marker:1) ベースのブロック表示 |
 | GUI | ボタン式Inventory GUI（クリックイベント） |
-| カスタムエンチャント | PDCベース（Bootstrap不使用） |
+| カスタムエンチャント | Paper Registry APIベース |

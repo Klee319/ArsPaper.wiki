@@ -4,9 +4,11 @@
 - [[ホーム|Home]]
 - [[はじめに|Getting-Started]]
 - [[コマンド一覧|Commands]]
+- [[GUI一覧|GUI-Reference]]
 
 **スペル**
 - [[スペルシステム|Spell-System]]
+- [[マナシステム|Mana-System]]
 - [[フォーム一覧|Spell-Forms]]
 - [[エフェクト一覧|Spell-Effects]]
 - [[オーグメント一覧|Spell-Augments]]
@@ -16,14 +18,12 @@
 - [[カスタムアイテム|Custom-Items]]
 - [[防具システム|Armor-System]]
 - [[スレッドシステム|Thread-System]]
+- [[エンチャント|Enchantments]]
 - [[素材アイテム|Materials]]
 
 **ブロック・設備**
 - [[Sourceシステム|Source-System]]
 - [[儀式システム|Ritual-System]]
 
-**その他**
-- [[エンチャント|Enchantments]]
-- [[マナシステム|Mana-System]]
-- [[GUI一覧|GUI-Reference]]
+**設定**
 - [[設定ファイル|Configuration]]
