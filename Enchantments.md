@@ -23,6 +23,13 @@ ArsPaperのエンチャントはPaper レジストリAPIベースで実装され
 |--------|------|
 | I | スペルブックに適用するとグリフアンロックチェックをスキップ（他プレイヤーの未解放グリフを含むスペルも発動可能にする） |
 
+### 回生（Soulbound / Rebirth）
+| レベル | 効果 |
+|--------|------|
+| I | アイテムの耐久値が0になると、エンチャントを消費して耐久値を全回復する |
+
+回生エンチャントは装備・ツールに適用可能です。耐久値が尽きる瞬間にエンチャントが発動し、アイテムが破壊される代わりに全回復します。エンチャントは1回の発動で消費されます。
+
 ## 適用方法
 
 1. **エンチャント本の入手**: エンチャント本クラフト儀式で作成
@@ -40,22 +47,28 @@ ArsPaperのエンチャントはPaper レジストリAPIベースで実装され
 | レベル | コアアイテム | 台座素材 | ソース消費 |
 |--------|-------------|---------------|-----------|
 | I | BOOK | source_gem x2, GHAST_TEAR x1, LAPIS_LAZULI x2 | 500 |
-| II | BOOK | source_gem x3, GHAST_TEAR x2, LAPIS_LAZULI x4 | 1,000 |
-| III | BOOK | source_gem x4, GHAST_TEAR x3, LAPIS_LAZULI x8 | 2,000 |
+| II | BOOK | source_gem x3, GHAST_TEAR x2, DIAMOND_BLOCK x1 | 1,000 |
+| III | BOOK | source_gem x4, GHAST_TEAR x2, NETHER_STAR x1 | 2,000 |
 
 ### マナ上昇
 
 | レベル | コアアイテム | 台座素材 | ソース消費 |
 |--------|-------------|---------------|-----------|
-| I | BOOK | source_gem x2, DIAMOND x2, LAPIS_LAZULI x2 | 500 |
-| II | BOOK | source_gem x3, DIAMOND x4, LAPIS_LAZULI x4 | 1,000 |
-| III | BOOK | source_gem x4, DIAMOND_BLOCK x1, LAPIS_LAZULI x8 | 2,000 |
+| I | BOOK | source_gem x2, ECHO_SHARD x1, LAPIS_LAZULI x2 | 500 |
+| II | BOOK | source_gem x3, ECHO_SHARD x1, DIAMOND_BLOCK x1 | 1,000 |
+| III | BOOK | source_gem x4, ECHO_SHARD x1, NETHER_STAR x1 | 2,000 |
 
 ### 共有
 
 | レベル | コアアイテム | 台座素材 | ソース消費 |
 |--------|-------------|---------------|-----------|
-| I | BOOK | source_gem x2, ENDER_PEARL x2, PHANTOM_MEMBRANE x2, source_gem x3 | 1,200 |
+| I | BOOK | source_gem_block x2, ENDER_EYE x4, NETHER_STAR x1, DIAMOND_BLOCK x1 | 3,000 |
+
+### 回生
+
+| レベル | コアアイテム | 台座素材 | ソース消費 |
+|--------|-------------|---------------|-----------|
+| I | BOOK | source_gem_block x2, DIAMOND_BLOCK x1, TOTEM_OF_UNDYING x1, GOLDEN_APPLE x2 | 2,000 |
 
 ## 防具トリム・染色との互換性
 
@@ -63,8 +76,8 @@ ArsPaperのエンチャントはPaper レジストリAPIベースで実装され
 
 ## ルートテーブル
 
-一部のエンチャント本はモンスタードロップからも入手可能です：
-- エンチャント本ドロップ確率: 5%
-- 金のりんごドロップ確率: 1%
+一部のエンチャント本はチェストルートからも入手可能です：
+- エンチャント本出現確率: 5%
+- 金のりんご出現確率: 1%
 
 （`config.yml` の `loot` セクションで設定変更可能）

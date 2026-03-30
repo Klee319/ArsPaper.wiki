@@ -8,7 +8,7 @@ ArsPaperの動作はすべて設定ファイルで制御されます。サーバ
 
 | ファイル | 説明 |
 |---------|------|
-| `config.yml` | プラグインの基本設定（マナ、統合版互換、ルートテーブル） |
+| `config.yml` | プラグインの基本設定（マナ、統合版互換、エンチャント、モブドロップ、ルートテーブル） |
 | `glyphs.yml` | グリフ（スペルコンポーネント）の定義 - ティア、マナコスト、増強上限、パラメータ、解放コスト |
 | `items.yml` | アイテムレシピ（作業台・儀式）と儀式エフェクトの定義 |
 | `materials.yml` | 中間素材アイテム（ソースジェム、マジックファイバー等）の定義 |
@@ -49,6 +49,21 @@ geyser:
   # リソースパック未使用の統合版ブリッジ（Geyser等）サーバーではtrueにすること
   disable-custom-model-data: true
 
+# カスタムエンチャント定数
+# 金床でメイジ防具に適用した際のボーナス値
+enchantments:
+  mana-regen-per-level: [0, 1, 3, 6]    # Lv0(未使用), Lv1, Lv2, Lv3
+  mana-boost-per-level: [0, 15, 30, 50]  # Lv0(未使用), Lv1, Lv2, Lv3
+  max-level: 3
+
+# モブドロップ設定
+mob-drops:
+  # ウォーデン討伐時に残響の欠片をドロップするか
+  warden-echo-shard: false
+  # ドロップ数（min-max、ドロップ増加エンチャントで追加加算）
+  warden-echo-shard-min: 0
+  warden-echo-shard-max: 2
+
 loot:
   # ルートチェスト機能の有効/無効
   enabled: true
@@ -69,9 +84,15 @@ loot:
 | `mana.regen-interval-ticks` | int | `20` | マナ回復の間隔（tick）。20 = 1秒ごとに回復 |
 | `mana.per-glyph-unlock-bonus` | int | `5` | グリフを1つ解放するごとに最大マナが増加する量。50グリフ解放で+250 |
 | `geyser.disable-custom-model-data` | bool | `true` | 統合版ブリッジ（Geyser等）サーバーでは `true` 推奨。リソースパック使用時は `false` に |
+| `enchantments.mana-regen-per-level` | int[] | `[0,1,3,6]` | マナ再生エンチャントの各レベルのリジェン量。index=レベル |
+| `enchantments.mana-boost-per-level` | int[] | `[0,15,30,50]` | マナ上昇エンチャントの各レベルの最大マナ増加量。index=レベル |
+| `enchantments.max-level` | int | `3` | カスタムエンチャントの最大レベル |
+| `mob-drops.warden-echo-shard` | bool | `false` | `true` でウォーデン討伐時に残響の欠片をドロップ |
+| `mob-drops.warden-echo-shard-min` | int | `0` | 残響の欠片の最小ドロップ数 |
+| `mob-drops.warden-echo-shard-max` | int | `2` | 残響の欠片の最大ドロップ数（ドロップ増加で追加加算） |
 | `loot.enabled` | bool | `true` | `false` でルートチェストへのカスタムアイテム追加を完全無効化 |
-| `loot.enchant-book-chance` | double | `0.05` | マナ再生/マナ上昇エンチャント本の出現率（5%） |
-| `loot.enchanted-golden-apple-chance` | double | `0.01` | エンチャント金リンゴの出現率（1%） |
+| `loot.enchant-book-chance` | double | `0.05` | マナ再生/マナ上昇エンチャント本のチェスト出現率（5%） |
+| `loot.enchanted-golden-apple-chance` | double | `0.01` | エンチャント金リンゴのチェスト出現率（1%） |
 
 ### 設定例：高マナサーバー
 
@@ -580,6 +601,7 @@ ritual_effects:
 | `mana_regen` | マナ再生エンチャント（マナ回復速度上昇） |
 | `mana_boost` | マナ上昇エンチャント（最大マナ増加） |
 | `share` | 共有エンチャント |
+| `soulbound` | 回生エンチャント（耐久値0で消費→全回復） |
 
 ---
 
